@@ -47,7 +47,6 @@ export default function App() {
     e.preventDefault();
 
     if (!text || !amount) {
-      // In a real app, use a better UI alert, but this is simple logic
       return; 
     }
 
